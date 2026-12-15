@@ -1,0 +1,102 @@
+[
+  {
+    "id": "furniture-compact-gray-sofa",
+    "categoryId": "furniture",
+    "furnitureType": "sofa",
+    "name": "Compact Gray Loveseat",
+    "specification": "Polyester fabric · W121 × D78 × H68 cm · 2 seats",
+    "description": "Polyester fabric · W121 × D78 × H68 cm · 2 seats",
+    "image": "/products/furniture-additions/compact-gray-sofa.webp",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "furniture-sand-two-seat-sofa",
+    "categoryId": "furniture",
+    "furnitureType": "sofa",
+    "name": "Sand Two-Seat Sofa",
+    "specification": "Polyester fabric · W180 × D88 × H66 cm · 2 seats",
+    "description": "Polyester fabric · W180 × D88 × H66 cm · 2 seats",
+    "image": "/products/furniture-additions/sand-two-seat-sofa.webp",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "furniture-white-twin-bed",
+    "categoryId": "furniture",
+    "furnitureType": "bed",
+    "name": "White Twin Bed Frame",
+    "specification": "Steel · Twin 97 × 191 cm · slats included · no mattress",
+    "description": "Steel · Twin 97 × 191 cm · slats included · no mattress",
+    "image": "/products/furniture-additions/white-twin-bed.webp",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "furniture-pine-queen-bed",
+    "categoryId": "furniture",
+    "furnitureType": "bed",
+    "name": "Pine Queen Bed Frame",
+    "specification": "Pine · Queen 152 × 203 cm · slats included · no mattress",
+    "description": "Pine · Queen 152 × 203 cm · slats included · no mattress",
+    "image": "/products/furniture-additions/pine-queen-bed.webp",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "furniture-white-double-wardrobe",
+    "categoryId": "furniture",
+    "furnitureType": "wardrobe",
+    "name": "White Two-Door Wardrobe",
+    "specification": "Engineered wood · W79 × D55 × H176 cm · 2 doors",
+    "description": "Engineered wood · W79 × D55 × H176 cm · 2 doors",
+    "image": "/products/furniture-additions/white-double-wardrobe.webp",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "furniture-white-triple-wardrobe",
+    "categoryId": "furniture",
+    "furnitureType": "wardrobe",
+    "name": "White Three-Door Wardrobe",
+    "specification": "Engineered wood · W117 × D55 × H176 cm · 3 doors",
+    "description": "Engineered wood · W117 × D55 × H176 cm · 3 doors",
+    "image": "/products/furniture-additions/white-triple-wardrobe.webp",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "furniture-black-dining-table",
+    "categoryId": "furniture",
+    "furnitureType": "dining-table",
+    "name": "Compact Black Dining Table",
+    "specification": "Steel & engineered wood · 110 × 67 cm · table only",
+    "description": "Steel & engineered wood · 110 × 67 cm · table only",
+    "image": "/products/furniture-additions/black-dining-table.webp",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "furniture-white-round-dining-table",
+    "categoryId": "furniture",
+    "furnitureType": "dining-table",
+    "name": "White Round Dining Table",
+    "specification": "Steel & engineered wood · Ø107 × H75 cm · table only",
+    "description": "Steel & engineered wood · Ø107 × H75 cm · table only",
+    "image": "/products/furniture-additions/white-round-dining-table.webp",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "furniture-brown-large-coffee-table",
+    "categoryId": "furniture",
+    "furnitureType": "coffee-table",
+    "name": "Brown Shelf Coffee Table",
+    "specification": "Engineered wood · 118 × 78 × 45 cm · 1 table",
+    "description": "Engineered wood · 118 × 78 × 45 cm · 1 table",
+    "image": "/products/furniture-additions/brown-large-coffee-table.webp",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "furniture-round-glass-coffee-table",
+    "categoryId": "furniture",
+    "furnitureType": "coffee-table",
+    "name": "Round Glass Coffee Table",
+    "specification": "Glass & steel · Ø75 × H45 cm · 1 table",
+    "description": "Glass & steel · Ø75 × H45 cm · 1 table",
+    "image": "/products/furniture-additions/round-glass-coffee-table.webp",
+    "imageType": "generated-illustration"
+  }
+]

@@ -4,7 +4,7 @@
 
 原项目 63 件商品的价格来自固定数组加分类偏移，缺少商品依据，已移除。
 此前修正三件明显偏高的商品，采用有来源的同类美国零售参考价。
-原有三件已恢复价格展示和购买操作，其余 60 件保持待核价。另新增 30 件商品，当前总计 93 件，其中 33 件可售。
+原有三件已恢复价格展示和购买操作，其余 60 件保持待核价。先新增 30 件家居商品，再新增 10 件家具，当前总计 103 件，其中 43 件可售。
 
 | 商品 | 原截图价格 | 调整后售价 | 美国市场参考来源 |
 | --- | --- | --- | --- |
@@ -79,3 +79,23 @@
 | Fresh Linen Reed Diffuser | Fresh linen scent · 100 mL · bottle + 6 reeds | $10.00 | Threshold 100 mL reed diffuser | [Target US](https://www.target.com/s/reed%20diffusers) |
 | White Bedside Lamp | Fabric shade & plastic base · 29 cm · bulb excluded | $10.00 | Room Essentials mini white bedside lamp, bulb excluded | [Target US](https://www.target.com/p/-/A-94714408) |
 | Black Adjustable Desk Lamp | Steel · 35 cm tall · bulb excluded | $8.00 | Room Essentials black task table lamp | [Target US](https://www.target.com/s/desk%2Blamp%2Broom%2Bessentials) |
+
+## 再新增 10 件家具
+
+沙发、床、衣柜、餐桌、茶几各 2 件。全部采用内置 image_gen 单独生成的商品示意图，保存为 `public/products/furniture-additions/*.webp`。
+提示词记录在 `docs/furniture-image-prompts.json`；商品和逐件核价记录在 `src/data/furniture-products.json`、`src/data/furniture-pricing.json`。
+以美国同类商品公开零售价为参考，不冒充 IKEA 品牌商品或精确同款，颜色及设计可能不同。参考日期 2026-12-15，价格不含税费和运费。
+床架含排骨架、不含床垫、床品及枕头；餐桌仅含桌子、不含椅子；沙发价格包含面料。尺寸和材质是图片生成及选品规格，供货前需按实际商品核实。
+
+| 商品 | 规格和所含部件 | 售价 USD | 参考零售商品 | 来源 |
+| --- | --- | ---: | --- | --- |
+| Compact Gray Loveseat | Polyester fabric · W121 × D78 × H68 cm · 2 seats | $149.00 | GLOSTAD 较大款沙发 $199 作为价格上限，121 cm 小双人款按体量调低 | [IKEA US](https://www.ikea.com/us/en/p/glostad-sofa-knisa-dark-gray-40595942/) |
+| Sand Two-Seat Sofa | Polyester fabric · W180 × D88 × H66 cm · 2 seats | $349.00 | KLIPPAN loveseat, Vissle gray, frame and cover included | [IKEA US](https://www.ikea.com/us/en/p/klippan-loveseat-vissle-gray-s09010617/) |
+| White Twin Bed Frame | Steel · Twin 97 × 191 cm · slats included · no mattress | $99.00 | VEVELSTAD white Twin steel bed frame, slatted base included | [IKEA US](https://www.ikea.com/us/en/cat/twin-beds-16285/) |
+| Pine Queen Bed Frame | Pine · Queen 152 × 203 cm · slats included · no mattress | $199.00 | TARVA pine/Luröy Queen bed frame, slatted base included | [IKEA US](https://www.ikea.com/us/en/cat/bed-frames-16284/?msockid=187f5946568b6ec71fff4fa657176fa0) |
+| White Two-Door Wardrobe | Engineered wood · W79 × D55 × H176 cm · 2 doors | $149.99 | KLEPPSTAD white two-door wardrobe, 79 × 55 × 176 cm | [IKEA US](https://www.ikea.com/us/en/p/kleppstad-wardrobe-with-2-doors-white-90586803/) |
+| White Three-Door Wardrobe | Engineered wood · W117 × D55 × H176 cm · 3 doors | $199.99 | KLEPPSTAD white three-door wardrobe, 117 × 55 × 176 cm | [IKEA US](https://www.ikea.com/us/en/p/kleppstad-wardrobe-with-3-doors-white-20441757/) |
+| Compact Black Dining Table | Steel & engineered wood · 110 × 67 cm · table only | $69.99 | SANDSBERG black dining table, 110 × 67 cm, chairs excluded | [IKEA US](https://www.ikea.com/us/en/rooms/dining/?msockid=393e739e794d61580ff2654a781f601f) |
+| White Round Dining Table | Steel & engineered wood · Ø107 × H75 cm · table only | $109.99 | VIHALS white round dining table, 42 1/8 inches / 107 cm, chairs excluded | [IKEA US](https://www.ikea.com/us/en/cat/vihals-dining-room-series-700641/) |
+| Brown Shelf Coffee Table | Engineered wood · 118 × 78 × 45 cm · 1 table | $49.99 | LACK black-brown coffee table, 118 × 78 cm | [IKEA US](https://www.ikea.com/us/en/p/lack-coffee-table-black-brown-00104291/) |
+| Round Glass Coffee Table | Glass & steel · Ø75 × H45 cm · 1 table | $99.99 | VITTSJÖ black-brown glass coffee table, diameter75 cm | [IKEA US](https://www.ikea.com/us/en/p/vittsjoe-coffee-table-black-brown-glass-80213309/) |

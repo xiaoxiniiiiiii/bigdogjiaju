@@ -1,0 +1,46 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-12-15",
+  "prompts": [
+    {
+      "id": "furniture-compact-gray-sofa",
+      "prompt": "Use case: product-mockup. Asset type: independent square ecommerce furniture product photo. Subject: ONE compact affordable charcoal gray polyester fabric two-seat loveseat, 121 cm wide 78 cm deep 68 cm high, two small seat cushions, simple narrow upholstered arms, thin black metal legs, no loose decorative cushions, not a sectional. Photorealistic studio catalog photography of affordable furniture, accurate shape and materials, full object visible with 12 percent safe margin, centered, front three-quarter view, matching realistic proportions. Solid warm off-white seamless studio background, soft daylight and subtle floor shadow. Comfortable solid colors only. No gradients, text, labels, logos, watermark, collage, props, room, luxury embellishment or extra products."
+    },
+    {
+      "id": "furniture-sand-two-seat-sofa",
+      "prompt": "Use case: product-mockup. Asset type: independent square ecommerce furniture product photo. Subject: ONE sand beige polyester upholstered low boxy two-seat sofa, 180 cm wide 88 cm deep 66 cm high, thick squared upholstered arms, continuous single long seat cushion, short metal legs, affordable plain construction, not leather, no cushions or throw. Photorealistic studio catalog photography of affordable furniture, accurate shape and materials, full object visible with 12 percent safe margin, centered, front three-quarter view, matching realistic proportions. Solid warm off-white seamless studio background, soft daylight and subtle floor shadow. Comfortable solid colors only. No gradients, text, labels, logos, watermark, collage, props, room, luxury embellishment or extra products."
+    },
+    {
+      "id": "furniture-white-twin-bed",
+      "prompt": "Use case: product-mockup. Asset type: independent square ecommerce furniture product photo. Subject: ONE simple white powder-coated steel TWIN bed frame sized for 97 by 191 cm mattress, plain low horizontal headboard, visible pale wood slatted bed base included. IMPORTANT show bare bed frame and wooden slats only, NO MATTRESS, no bedding, no pillows, no storage drawers. Photorealistic studio catalog photography of affordable furniture, accurate shape and materials, full object visible with 12 percent safe margin, centered, front three-quarter view, matching realistic proportions. Solid warm off-white seamless studio background, soft daylight and subtle floor shadow. Comfortable solid colors only. No gradients, text, labels, logos, watermark, collage, props, room, luxury embellishment or extra products."
+    },
+    {
+      "id": "furniture-pine-queen-bed",
+      "prompt": "Use case: product-mockup. Asset type: independent square ecommerce furniture product photo. Subject: ONE simple untreated light natural pine QUEEN bed frame sized for 152 by 203 cm mattress, straight square legs and simple slatted headboard, visible full pale wooden slatted bed base included, affordable everyday joinery. Show bare frame and slats only, NO MATTRESS, no bedding, no pillows, no drawers. Photorealistic studio catalog photography of affordable furniture, accurate shape and materials, full object visible with 12 percent safe margin, centered, front three-quarter view, matching realistic proportions. Solid warm off-white seamless studio background, soft daylight and subtle floor shadow. Comfortable solid colors only. No gradients, text, labels, logos, watermark, collage, props, room, luxury embellishment or extra products."
+    },
+    {
+      "id": "furniture-white-double-wardrobe",
+      "prompt": "Use case: product-mockup. Asset type: independent square ecommerce furniture product photo. Subject: ONE basic white flat-panel engineered wood wardrobe 79 cm wide 55 cm deep 176 cm tall, EXACTLY TWO full-height hinged closed doors, two small white handles in the middle, flat top and plain plinth, affordable apartment furniture, no drawers, no carved trim. Photorealistic studio catalog photography of affordable furniture, accurate shape and materials, full object visible with 12 percent safe margin, centered, front three-quarter view, matching realistic proportions. Solid warm off-white seamless studio background, soft daylight and subtle floor shadow. Comfortable solid colors only. No gradients, text, labels, logos, watermark, collage, props, room, luxury embellishment or extra products."
+    },
+    {
+      "id": "furniture-white-triple-wardrobe",
+      "prompt": "Use case: product-mockup. Asset type: independent square ecommerce furniture product photo. Subject: ONE simple white flat-panel engineered wood wardrobe 117 cm wide 55 cm deep 176 cm tall, EXACTLY THREE equal full-height closed hinged doors with THREE small white handles, flat top and plain plinth, inexpensive particleboard construction, no drawers, no mirrors, no carved trim. Photorealistic studio catalog photography of affordable furniture, accurate shape and materials, full object visible with 12 percent safe margin, centered, front three-quarter view, matching realistic proportions. Solid warm off-white seamless studio background, soft daylight and subtle floor shadow. Comfortable solid colors only. No gradients, text, labels, logos, watermark, collage, props, room, luxury embellishment or extra products."
+    },
+    {
+      "id": "furniture-black-dining-table",
+      "prompt": "Use case: product-mockup. Asset type: independent square ecommerce furniture product photo. Subject: ONE simple rectangular black dining table 110 cm by 67 cm and 75 cm high, thin black engineered wood top, four slender square black steel legs, affordable small apartment furniture, EMPTY table. NO CHAIRS, no dishes or decor. Photorealistic studio catalog photography of affordable furniture, accurate shape and materials, full object visible with 12 percent safe margin, centered, front three-quarter view, matching realistic proportions. Solid warm off-white seamless studio background, soft daylight and subtle floor shadow. Comfortable solid colors only. No gradients, text, labels, logos, watermark, collage, props, room, luxury embellishment or extra products."
+    },
+    {
+      "id": "furniture-white-round-dining-table",
+      "prompt": "Use case: product-mockup. Asset type: independent square ecommerce furniture product photo. Subject: ONE simple white round dining table, circular top diameter107 cm height75 cm, plain engineered wood top and four slender white steel legs, affordable everyday construction, empty table, NO CHAIRS, no dishes or decor. Photorealistic studio catalog photography of affordable furniture, accurate shape and materials, full object visible with 12 percent safe margin, centered, front three-quarter view, matching realistic proportions. Solid warm off-white seamless studio background, soft daylight and subtle floor shadow. Comfortable solid colors only. No gradients, text, labels, logos, watermark, collage, props, room, luxury embellishment or extra products."
+    },
+    {
+      "id": "furniture-brown-large-coffee-table",
+      "prompt": "Use case: product-mockup. Asset type: independent square ecommerce furniture product photo. Subject: ONE dark brown rectangular simple engineered wood coffee table, 118 by 78 cm and 45 cm tall, plain flat top four thick square legs and one open lower shelf, inexpensive foil-finish particleboard look, not solid hardwood, no props. Photorealistic studio catalog photography of affordable furniture, accurate shape and materials, full object visible with 12 percent safe margin, centered, front three-quarter view, matching realistic proportions. Solid warm off-white seamless studio background, soft daylight and subtle floor shadow. Comfortable solid colors only. No gradients, text, labels, logos, watermark, collage, props, room, luxury embellishment or extra products."
+    },
+    {
+      "id": "furniture-round-glass-coffee-table",
+      "prompt": "Use case: product-mockup. Asset type: independent square ecommerce furniture product photo. Subject: ONE simple round clear glass-top coffee table, diameter75 cm height45 cm, thin black metal open frame and dark brown round lower shelf, four thin black metal legs, inexpensive modern construction, EMPTY top and shelf, no props. Photorealistic studio catalog photography of affordable furniture, accurate shape and materials, full object visible with 12 percent safe margin, centered, front three-quarter view, matching realistic proportions. Solid warm off-white seamless studio background, soft daylight and subtle floor shadow. Comfortable solid colors only. No gradients, text, labels, logos, watermark, collage, props, room, luxury embellishment or extra products."
+    }
+  ]
+}

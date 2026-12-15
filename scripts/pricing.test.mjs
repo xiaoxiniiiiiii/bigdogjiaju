@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {categories} from '../src/categories.mjs';
-import {products, newProducts} from '../src/catalog.mjs';
+import {products, newProducts, furnitureProducts} from '../src/catalog.mjs';
 import {isVerifiedPrice, isDocumentedPrice, canPurchase, formatMoney, cartTotal} from '../src/pricing.mjs';
 
 const pricing = JSON.parse(fs.readFileSync(new URL('../src/data/pricing.json', import.meta.url), 'utf8'));
@@ -60,7 +60,7 @@ test('market references retain their evidence without claiming an exact match', 
 
 test('30 additions have unique images, specifications and supported affordable prices', () => {
   assert.equal(newProducts.length,30);
-  assert.equal(products.length,93);
+  assert.equal(products.length,103);
   assert.equal(new Set(products.map(p=>p.id)).size,products.length);
   assert.equal(new Set(newProducts.map(p=>p.image)).size,30);
   const counts={};
@@ -91,4 +91,30 @@ test('cart amounts use integer cents and reject pending prices or invalid quanti
   for (const qty of [0,-1,0.5,Infinity,Number.MAX_SAFE_INTEGER]) assert.equal(cartTotal([{...product,qty}]), null);
   assert.equal(formatMoney(null), 'Price pending');
   assert.equal(formatMoney(0), '$0.00');
+});
+
+test('10 furniture additions cover five types with complete images and supported pricing', () => {
+  assert.equal(furnitureProducts.length,10);
+  const counts={};
+  const usedImages=new Set(products.map(p=>p.image));
+  assert.equal(usedImages.size,products.length);
+  for (const product of furnitureProducts) {
+    counts[product.furnitureType]=(counts[product.furnitureType]||0)+1;
+    assert.equal(product.categoryId,'furniture');
+    assert.ok(canPurchase(product));
+    assert.equal(product.specification,product.pricing.specification);
+    assert.equal(product.name,product.pricing.name);
+    assert.ok(product.pricing.priceCents<=product.pricing.source.priceCents);
+    const asset=fs.readFileSync(new URL('../public'+product.image,import.meta.url));
+    assert.equal(asset.toString('ascii',0,4),'RIFF');
+    assert.equal(asset.toString('ascii',8,12),'WEBP');
+    if(product.furnitureType==='bed') {
+      assert.ok(product.specification.includes('no mattress'));
+      assert.ok(product.specification.includes('slats included'));
+    }
+    if(product.furnitureType==='dining-table') assert.ok(product.specification.includes('table only'));
+  }
+  assert.deepEqual(counts,{sofa:2,bed:2,wardrobe:2,'dining-table':2,'coffee-table':2});
+  const cart=furnitureProducts.map(p=>({...p,qty:2}));
+  assert.equal(cartTotal(cart),furnitureProducts.reduce((sum,p)=>sum+2*p.pricing.priceCents,0));
 });

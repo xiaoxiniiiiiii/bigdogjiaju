@@ -1,0 +1,182 @@
+{
+  "furniture-compact-gray-sofa": {
+    "name": "Compact Gray Loveseat",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 14900,
+    "specification": "Polyester fabric · W121 × D78 × H68 cm · 2 seats",
+    "pricingBasis": "Comparable US retail furniture of similar size, materials and included parts. Unbranded generated product illustration; not an exact branded product match. Price excludes tax and shipping.  Compact 121 cm two-seat design is priced at $149, below the larger comparison sofa at $199.",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "GLOSTAD upholstered sofa, Knisa dark gray; larger-format comparison ceiling",
+      "url": "https://www.ikea.com/us/en/p/glostad-sofa-knisa-dark-gray-40595942/",
+      "currency": "USD",
+      "priceCents": 19900,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "furniture-sand-two-seat-sofa": {
+    "name": "Sand Two-Seat Sofa",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 34900,
+    "specification": "Polyester fabric · W180 × D88 × H66 cm · 2 seats",
+    "pricingBasis": "Comparable US retail furniture of similar size, materials and included parts. Unbranded generated product illustration; not an exact branded product match. Price excludes tax and shipping. ",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "KLIPPAN loveseat, Vissle gray, frame and cover included",
+      "url": "https://www.ikea.com/us/en/p/klippan-loveseat-vissle-gray-s09010617/",
+      "currency": "USD",
+      "priceCents": 34900,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "furniture-white-twin-bed": {
+    "name": "White Twin Bed Frame",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 9900,
+    "specification": "Steel · Twin 97 × 191 cm · slats included · no mattress",
+    "pricingBasis": "Comparable US retail furniture of similar size, materials and included parts. Unbranded generated product illustration; not an exact branded product match. Price excludes tax and shipping. Frame and slats only; mattress, bedding and pillows excluded.",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "VEVELSTAD white Twin steel bed frame, slatted base included",
+      "url": "https://www.ikea.com/us/en/p/vevelstad-bed-frame-white-10518276/",
+      "currency": "USD",
+      "priceCents": 9900,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "furniture-pine-queen-bed": {
+    "name": "Pine Queen Bed Frame",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 19900,
+    "specification": "Pine · Queen 152 × 203 cm · slats included · no mattress",
+    "pricingBasis": "Comparable US retail furniture of similar size, materials and included parts. Unbranded generated product illustration; not an exact branded product match. Price excludes tax and shipping. Frame and slats only; mattress, bedding and pillows excluded.",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "TARVA pine/Luröy Queen bed frame, slatted base included",
+      "url": "https://www.ikea.com/us/en/cat/bed-frames-16284/?msockid=187f5946568b6ec71fff4fa657176fa0",
+      "currency": "USD",
+      "priceCents": 19900,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "furniture-white-double-wardrobe": {
+    "name": "White Two-Door Wardrobe",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 14999,
+    "specification": "Engineered wood · W79 × D55 × H176 cm · 2 doors",
+    "pricingBasis": "Comparable US retail furniture of similar size, materials and included parts. Unbranded generated product illustration; not an exact branded product match. Price excludes tax and shipping. ",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "KLEPPSTAD white two-door wardrobe, 79 × 55 × 176 cm",
+      "url": "https://www.ikea.com/us/en/p/kleppstad-wardrobe-with-2-doors-white-90586803/",
+      "currency": "USD",
+      "priceCents": 14999,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "furniture-white-triple-wardrobe": {
+    "name": "White Three-Door Wardrobe",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 19999,
+    "specification": "Engineered wood · W117 × D55 × H176 cm · 3 doors",
+    "pricingBasis": "Comparable US retail furniture of similar size, materials and included parts. Unbranded generated product illustration; not an exact branded product match. Price excludes tax and shipping. ",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "KLEPPSTAD white three-door wardrobe, 117 × 55 × 176 cm",
+      "url": "https://www.ikea.com/us/en/p/kleppstad-wardrobe-with-3-doors-white-20441757/",
+      "currency": "USD",
+      "priceCents": 19999,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "furniture-black-dining-table": {
+    "name": "Compact Black Dining Table",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 6999,
+    "specification": "Steel & engineered wood · 110 × 67 cm · table only",
+    "pricingBasis": "Comparable US retail furniture of similar size, materials and included parts. Unbranded generated product illustration; not an exact branded product match. Price excludes tax and shipping. Table only; chairs excluded.",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "SANDSBERG black dining table, 110 × 67 cm, chairs excluded",
+      "url": "https://www.ikea.com/us/en/rooms/dining/?msockid=393e739e794d61580ff2654a781f601f",
+      "currency": "USD",
+      "priceCents": 6999,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "furniture-white-round-dining-table": {
+    "name": "White Round Dining Table",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 10999,
+    "specification": "Steel & engineered wood · Ø107 × H75 cm · table only",
+    "pricingBasis": "Comparable US retail furniture of similar size, materials and included parts. Unbranded generated product illustration; not an exact branded product match. Price excludes tax and shipping. Table only; chairs excluded.",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "VIHALS white round dining table, 42 1/8 inches / 107 cm, chairs excluded",
+      "url": "https://www.ikea.com/us/en/cat/vihals-dining-room-series-700641/",
+      "currency": "USD",
+      "priceCents": 10999,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "furniture-brown-large-coffee-table": {
+    "name": "Brown Shelf Coffee Table",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 4999,
+    "specification": "Engineered wood · 118 × 78 × 45 cm · 1 table",
+    "pricingBasis": "Comparable US retail furniture of similar size, materials and included parts. Unbranded generated product illustration; not an exact branded product match. Price excludes tax and shipping. ",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "LACK black-brown coffee table, 118 × 78 cm",
+      "url": "https://www.ikea.com/us/en/p/lack-coffee-table-black-brown-00104291/",
+      "currency": "USD",
+      "priceCents": 4999,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "furniture-round-glass-coffee-table": {
+    "name": "Round Glass Coffee Table",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 9999,
+    "specification": "Glass & steel · Ø75 × H45 cm · 1 table",
+    "pricingBasis": "Comparable US retail furniture of similar size, materials and included parts. Unbranded generated product illustration; not an exact branded product match. Price excludes tax and shipping. ",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "VITTSJÖ black-brown glass coffee table, diameter75 cm",
+      "url": "https://www.ikea.com/us/en/p/vittsjoe-coffee-table-black-brown-glass-80213309/",
+      "currency": "USD",
+      "priceCents": 9999,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  }
+}
