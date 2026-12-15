@@ -1,0 +1,272 @@
+[
+  {
+    "id": "new-pine-side-table",
+    "categoryId": "furniture",
+    "name": "Pine Side Table",
+    "specification": "Pine · 40 × 40 × 45 cm · 1 table",
+    "image": "/products/new/pine-side-table.webp",
+    "description": "Pine · 40 × 40 × 45 cm · 1 table",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-folding-chair",
+    "categoryId": "furniture",
+    "name": "Black Folding Chair",
+    "specification": "Steel & plastic · 1 chair",
+    "image": "/products/new/folding-chair.webp",
+    "description": "Steel & plastic · 1 chair",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-white-coffee-table",
+    "categoryId": "furniture",
+    "name": "White Coffee Table",
+    "specification": "Engineered wood · 90 × 55 cm · 1 table",
+    "image": "/products/new/white-coffee-table.webp",
+    "description": "Engineered wood · 90 × 55 cm · 1 table",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-metal-shelf",
+    "categoryId": "furniture",
+    "name": "White Metal Shelf",
+    "specification": "Steel · 60 × 25 × 116 cm · 1 shelf unit",
+    "image": "/products/new/metal-shelf.webp",
+    "description": "Steel · 60 × 25 × 116 cm · 1 shelf unit",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-cotton-curtains",
+    "categoryId": "soft",
+    "name": "Sand Cotton Curtains",
+    "specification": "Cotton · 145 × 250 cm each · 2 panels",
+    "image": "/products/new/cotton-curtains.webp",
+    "description": "Cotton · 145 × 250 cm each · 2 panels",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-sheer-curtains",
+    "categoryId": "soft",
+    "name": "White Sheer Curtains",
+    "specification": "Polyester voile · 280 × 250 cm each · 2 panels",
+    "image": "/products/new/sheer-curtains.webp",
+    "description": "Polyester voile · 280 × 250 cm each · 2 panels",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-flatweave-rug",
+    "categoryId": "soft",
+    "name": "Natural Flatweave Rug",
+    "specification": "Cotton · 155 × 220 cm · 1 rug",
+    "image": "/products/new/flatweave-rug.webp",
+    "description": "Cotton · 155 × 220 cm · 1 rug",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-gray-pile-rug",
+    "categoryId": "soft",
+    "name": "Gray Low-Pile Rug",
+    "specification": "Synthetic fiber · 80 × 150 cm · 1 rug",
+    "image": "/products/new/gray-pile-rug.webp",
+    "description": "Synthetic fiber · 80 × 150 cm · 1 rug",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-sage-cushion",
+    "categoryId": "soft",
+    "name": "Sage Throw Pillow",
+    "specification": "Polyester · 45 × 45 cm · insert included",
+    "image": "/products/new/sage-cushion.webp",
+    "description": "Polyester · 45 × 45 cm · insert included",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-oat-cushion",
+    "categoryId": "soft",
+    "name": "Oat Throw Pillow",
+    "specification": "Polyester · 45 × 45 cm · insert included",
+    "image": "/products/new/oat-cushion.webp",
+    "description": "Polyester · 45 × 45 cm · insert included",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-botanical-print",
+    "categoryId": "soft",
+    "name": "Botanical Framed Print",
+    "specification": "Paper & MDF frame · 30 × 40 cm · 1 print",
+    "image": "/products/new/botanical-print.webp",
+    "description": "Paper & MDF frame · 30 × 40 cm · 1 print",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-abstract-print",
+    "categoryId": "soft",
+    "name": "Abstract Framed Print",
+    "specification": "Paper & MDF frame · 30 × 40 cm · 1 print",
+    "image": "/products/new/abstract-print.webp",
+    "description": "Paper & MDF frame · 30 × 40 cm · 1 print",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-potted-succulent",
+    "categoryId": "soft",
+    "name": "Mini Faux Succulent",
+    "specification": "Artificial plant · 9 cm pot · pot included",
+    "image": "/products/new/potted-succulent.webp",
+    "description": "Artificial plant · 9 cm pot · pot included",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-potted-fern",
+    "categoryId": "soft",
+    "name": "Mini Faux Fern",
+    "specification": "Artificial plant · 9 cm pot · pot included",
+    "image": "/products/new/potted-fern.webp",
+    "description": "Artificial plant · 9 cm pot · pot included",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-white-sheet-set",
+    "categoryId": "essentials",
+    "name": "White Four-Piece Sheet Set",
+    "specification": "Microfiber · queen · flat + fitted + 2 pillowcases",
+    "image": "/products/new/white-sheet-set.webp",
+    "description": "Microfiber · queen · flat + fitted + 2 pillowcases",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-sage-sheet-set",
+    "categoryId": "essentials",
+    "name": "Sage Four-Piece Sheet Set",
+    "specification": "Microfiber · queen · flat + fitted + 2 pillowcases",
+    "image": "/products/new/sage-sheet-set.webp",
+    "description": "Microfiber · queen · flat + fitted + 2 pillowcases",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-sand-bath-towel",
+    "categoryId": "essentials",
+    "name": "Sand Cotton Bath Towel",
+    "specification": "Cotton · 70 × 140 cm · 1 towel",
+    "image": "/products/new/sand-bath-towel.webp",
+    "description": "Cotton · 70 × 140 cm · 1 towel",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-sage-bath-towel",
+    "categoryId": "essentials",
+    "name": "Sage Cotton Bath Towel",
+    "specification": "Cotton · 70 × 140 cm · 1 towel",
+    "image": "/products/new/sage-bath-towel.webp",
+    "description": "Cotton · 70 × 140 cm · 1 towel",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-clear-storage-box",
+    "categoryId": "essentials",
+    "name": "Clear Storage Box",
+    "specification": "Polypropylene · 11 L · lid included",
+    "image": "/products/new/clear-storage-box.webp",
+    "description": "Polypropylene · 11 L · lid included",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-fabric-storage-box",
+    "categoryId": "essentials",
+    "name": "Oat Fabric Storage Cube",
+    "specification": "Polyester · 33 × 38 × 33 cm · 1 open cube",
+    "image": "/products/new/fabric-storage-box.webp",
+    "description": "Polyester · 33 × 38 × 33 cm · 1 open cube",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-sage-bath-mat",
+    "categoryId": "essentials",
+    "name": "Sage Microfiber Bath Mat",
+    "specification": "Microfiber · 50 × 80 cm · 1 mat",
+    "image": "/products/new/sage-bath-mat.webp",
+    "description": "Microfiber · 50 × 80 cm · 1 mat",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-ivory-bath-mat",
+    "categoryId": "essentials",
+    "name": "Ivory Microfiber Bath Mat",
+    "specification": "Microfiber · 50 × 80 cm · 1 mat",
+    "image": "/products/new/ivory-bath-mat.webp",
+    "description": "Microfiber · 50 × 80 cm · 1 mat",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-clear-glass-vase",
+    "categoryId": "decor",
+    "name": "Clear Glass Bud Vase",
+    "specification": "Glass · 17 cm tall · 1 vase",
+    "image": "/products/new/clear-glass-vase.webp",
+    "description": "Glass · 17 cm tall · 1 vase",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-cream-ceramic-vase",
+    "categoryId": "decor",
+    "name": "Cream Ceramic Vase",
+    "specification": "Glazed ceramic · 20 cm tall · 1 vase",
+    "image": "/products/new/cream-ceramic-vase.webp",
+    "description": "Glazed ceramic · 20 cm tall · 1 vase",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-clay-knot",
+    "categoryId": "decor",
+    "name": "Clay Knot Ornament",
+    "specification": "Resin · 12 cm · 1 ornament",
+    "image": "/products/new/clay-knot.webp",
+    "description": "Resin · 12 cm · 1 ornament",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-ivory-arch",
+    "categoryId": "decor",
+    "name": "Ivory Arch Ornament",
+    "specification": "Resin · 15 cm tall · 1 ornament",
+    "image": "/products/new/ivory-arch.webp",
+    "description": "Resin · 15 cm tall · 1 ornament",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-amber-diffuser",
+    "categoryId": "decor",
+    "name": "Amber Reed Diffuser",
+    "specification": "Amber scent · 100 mL · bottle + 6 reeds",
+    "image": "/products/new/amber-diffuser.webp",
+    "description": "Amber scent · 100 mL · bottle + 6 reeds",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-linen-diffuser",
+    "categoryId": "decor",
+    "name": "Fresh Linen Reed Diffuser",
+    "specification": "Fresh linen scent · 100 mL · bottle + 6 reeds",
+    "image": "/products/new/linen-diffuser.webp",
+    "description": "Fresh linen scent · 100 mL · bottle + 6 reeds",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-white-table-lamp",
+    "categoryId": "decor",
+    "name": "White Bedside Lamp",
+    "specification": "Fabric shade & plastic base · 29 cm · bulb excluded",
+    "image": "/products/new/white-table-lamp.webp",
+    "description": "Fabric shade & plastic base · 29 cm · bulb excluded",
+    "imageType": "generated-illustration"
+  },
+  {
+    "id": "new-black-desk-lamp",
+    "categoryId": "decor",
+    "name": "Black Adjustable Desk Lamp",
+    "specification": "Steel · 35 cm tall · bulb excluded",
+    "image": "/products/new/black-desk-lamp.webp",
+    "description": "Steel · 35 cm tall · bulb excluded",
+    "imageType": "generated-illustration"
+  }
+]

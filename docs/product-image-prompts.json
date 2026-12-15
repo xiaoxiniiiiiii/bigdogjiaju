@@ -1,0 +1,126 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-12-15",
+  "prompts": [
+    {
+      "id": "new-pine-side-table",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE compact natural pine side table, four straight legs and square top, 40 cm wide and 45 cm tall, inexpensive practical construction. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-folding-chair",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE basic black folding chair with thin tubular steel frame and black plastic seat and backrest, unfolded. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-white-coffee-table",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE simple white rectangular engineered wood coffee table, 90 by 55 cm, four square legs, one lower shelf. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-metal-shelf",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE narrow white powder-coated steel freestanding shelving unit, four open shelves, 60 cm wide, 25 cm deep, 116 cm high, completely empty. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-cotton-curtains",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: EXACTLY TWO sand beige cotton curtain panels hanging straight side by side, 145 by 250 cm each, solid color woven cotton, both complete panels visible, no room decor. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-sheer-curtains",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: EXACTLY TWO white sheer polyester voile curtain panels hanging side by side, translucent lightweight, 280 by 250 cm each, full length visible, no furniture. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-flatweave-rug",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE rectangular flatwoven cotton rug in natural beige with fine charcoal woven lines, 155 by 220 cm, inexpensive thin cotton weave, overhead view, full rug visible. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-gray-pile-rug",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE medium gray solid color rectangular low-pile synthetic rug, 80 by 150 cm, overhead view with one corner slightly curled showing pile, whole rug visible. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-sage-cushion",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE square sage green plain woven polyester throw pillow, 45 by 45 cm, plump filling included, no pattern, no tassels. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-oat-cushion",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE square oatmeal beige plain woven polyester throw pillow, 45 by 45 cm, plump filling included, simple piped edge, no pattern. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-botanical-print",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE framed minimalist botanical line art print of olive leaves on cream paper, thin natural light wood-effect MDF frame, 30 by 40 cm, straight frontal view, no text. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-abstract-print",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE framed minimalist abstract art print with two solid flat color organic shapes in muted clay and sage on cream paper, thin natural light wood-effect MDF frame, 30 by 40 cm, frontal view, no text, no gradients. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-potted-succulent",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE small artificial green succulent with visibly realistic plastic fleshy leaves in basic matte white 9 cm diameter pot, inexpensive tabletop artificial plant. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-potted-fern",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE small artificial green fern in a basic matte white 9 cm diameter pot, artificial plastic leaves, inexpensive tabletop faux plant. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-white-sheet-set",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE white queen size MICROFIBER FOUR PIECE SHEET SET: exactly one neatly folded flat sheet, one separately folded fitted sheet with elastic edge visible, and two separately folded pillowcases, arranged four distinct folded items, no duvet, no quilt, no mattress, no extra props. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-sage-sheet-set",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE muted sage green queen size MICROFIBER FOUR PIECE SHEET SET: exactly one neatly folded flat sheet, one separately folded fitted sheet with elastic edge visible, and two separately folded pillowcases, arranged four distinct folded items, no duvet, no quilt, no mattress. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-sand-bath-towel",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE folded sand beige cotton terry bath towel, 70 by 140 cm unfolded, simple woven band border, everyday medium weight, single towel only. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-sage-bath-towel",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE folded sage green cotton terry bath towel, 70 by 140 cm unfolded, simple woven band border, everyday medium weight, single towel only. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-clear-storage-box",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE clear transparent polypropylene rectangular storage box with fitted clear lid, 11 liter capacity, approximately 39 by 28 by 14 cm, empty, inexpensive practical household container. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-fabric-storage-box",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE oatmeal beige fabric foldable storage cube, 33 by 38 by 33 cm, open top, one small fabric pull tab handle on front, empty, polyester fabric over board. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-sage-bath-mat",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE sage green rectangular microfiber chenille bath mat, 50 by 80 cm, dense soft small tuft texture, overhead view, full mat visible. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-ivory-bath-mat",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE ivory rectangular microfiber chenille bath mat, 50 by 80 cm, dense soft small tuft texture, overhead view, full mat visible. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-clear-glass-vase",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE small empty clear glass bud vase, 17 cm tall, rounded pear shaped body and short narrow opening, simple thin inexpensive glass, no flowers. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-cream-ceramic-vase",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE simple cream matte glazed ceramic vase, 20 cm tall, rounded cylindrical body and modest narrow neck, empty, inexpensive mass-produced ceramic, no flowers. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-clay-knot",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE small matte terracotta colored resin intertwined knot tabletop ornament, 12 cm wide, simple smooth affordable decorative craft, solid color, no stone or marble veining. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-ivory-arch",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE small ivory matte resin arch sculpture tabletop ornament with a flat base, 15 cm tall, simple affordable mass-produced decorative craft, solid color, no marble. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-amber-diffuser",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE clear cylindrical 100 mL glass reed diffuser bottle filled with pale amber fragrance liquid, exactly SIX slim natural rattan reeds fanning gently upward, simple natural wood collar, no label, no box, no candle. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-linen-diffuser",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE frosted white cylindrical 100 mL glass reed diffuser bottle filled with clear fragrance liquid, exactly SIX slim natural rattan reeds, simple natural wood collar, no labels, no box, no candle. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-white-table-lamp",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE small inexpensive bedside table lamp, white plastic cylindrical base and white fabric drum shade, 29 cm tall, lamp off, white cord neatly beside base, no other objects. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    },
+    {
+      "id": "new-black-desk-lamp",
+      "prompt": "Use case: product-mockup. Asset type: square ecommerce product catalog photo. Photorealistic, accurate affordable everyday merchandise. Subject: ONE basic black metal adjustable desk lamp with small round weighted base, short angled arm and conical metal shade, 35 cm tall, lamp off, black electrical cord neatly alongside base, no extra objects. Composition: centered full product with generous 12 percent safe margin, no clipping, three-quarter view unless overhead/frontal specified. Plain solid warm off-white seamless studio background, soft daylight and subtle contact shadow. Comfortable solid neutral colors. No text, logos, watermark, price, collage, decorative props, brand imitation, gradients or luxury embellishments. Only the stated product and exact stated quantity."
+    }
+  ]
+}

@@ -1,0 +1,656 @@
+{
+  "furniture-0": {
+    "name": "Cloud Sofa",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "furniture-1": {
+    "name": "Platform Bed",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "furniture-2": {
+    "name": "Oak Wardrobe",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "furniture-3": {
+    "name": "Round Dining Table",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "furniture-4": {
+    "name": "Low Coffee Table",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "furniture-5": {
+    "name": "Glass Wine Cabinet",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "furniture-6": {
+    "name": "Modular Storage Cabinet",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "furniture-7": {
+    "name": "Outdoor Table & Chairs",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "furniture-8": {
+    "name": "Folding Guest Bed",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "soft-0": {
+    "name": "Linen Curtains",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "soft-1": {
+    "name": "Wool Area Rug",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "soft-2": {
+    "name": "Boucle Cushion",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "soft-3": {
+    "name": "Framed Wall Art",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "soft-4": {
+    "name": "Potted Green Plant",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "soft-5": {
+    "name": "Sheer Voile Curtain",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "soft-6": {
+    "name": "Wooden Venetian Blinds",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "soft-7": {
+    "name": "Textured Wallcovering",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "soft-8": {
+    "name": "Handwoven Tapestry",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "soft-9": {
+    "name": "Support Pillow",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "soft-10": {
+    "name": "Floor Cushion",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "soft-11": {
+    "name": "Faux Floral Arrangement",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "soft-12": {
+    "name": "Foldable Screen",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "essentials-0": {
+    "name": "Bedding Set",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "essentials-1": {
+    "name": "Linen Towel",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "essentials-2": {
+    "name": "Storage Box",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "essentials-3": {
+    "name": "Woven Floor Mat",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "essentials-4": {
+    "name": "Cloud Quilt",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "essentials-5": {
+    "name": "Memory Pillow",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "essentials-6": {
+    "name": "Fitted Sheet",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "essentials-7": {
+    "name": "Bath Towel",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 799,
+    "specification": null,
+    "source": {
+      "retailer": "IKEA US",
+      "product": "VÅGSJÖN cotton bath towel, dark gray, 28 × 55 inches",
+      "url": "https://www.ikea.com/us/en/p/vagsjoen-bath-towel-dark-gray-30353608/",
+      "currency": "USD",
+      "priceCents": 799,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15",
+    "pricingBasis": "Comparable single cotton bath towel. Our item size, fiber content and weight remain unconfirmed."
+  },
+  "essentials-8": {
+    "name": "Soft Bathrobe",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "essentials-9": {
+    "name": "Laundry Basket",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "essentials-10": {
+    "name": "Clear Organizer",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "essentials-11": {
+    "name": "Canvas Storage Bag",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "essentials-12": {
+    "name": "Wood Hanger",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "essentials-13": {
+    "name": "Garment Cover",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "essentials-14": {
+    "name": "Tissue Box",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 1299,
+    "specification": null,
+    "source": {
+      "retailer": "Walmart US",
+      "product": "XINJIADZ beige tissue box organizer cover",
+      "url": "https://www.walmart.com/ip/17957417716",
+      "currency": "USD",
+      "priceCents": 1299,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15",
+    "pricingBasis": "Comparable beige tissue holder. Reference includes organizer compartments; our product dimensions and material remain unconfirmed."
+  },
+  "essentials-15": {
+    "name": "Home Slippers",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 1499,
+    "specification": null,
+    "source": {
+      "retailer": "Walmart US",
+      "product": "AVRNLIQ beige corduroy open-toe slide slippers, size 6.5–7",
+      "url": "https://www.walmart.com/ip/20553965933",
+      "currency": "USD",
+      "priceCents": 1499,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15",
+    "pricingBasis": "Similar beige ribbed fabric house slippers, one pair. Brand, material and size of our item remain unconfirmed."
+  },
+  "decor-0": {
+    "name": "Stoneware Vase",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "decor-1": {
+    "name": "Sculptural Vessel",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "decor-2": {
+    "name": "Cedar Incense",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "decor-3": {
+    "name": "Ceramic Table Lamp",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "decor-4": {
+    "name": "Arc Floor Lamp",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "decor-5": {
+    "name": "Wall Sconce",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "decor-6": {
+    "name": "Desk Clock",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "decor-7": {
+    "name": "Arch Mirror",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "decor-8": {
+    "name": "Brass Candleholder",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "decor-9": {
+    "name": "Abstract Sculpture",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "decor-10": {
+    "name": "Glass Wind Chime",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "decor-11": {
+    "name": "Glass Carafe",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "dining-0": {
+    "name": "Stoneware Dinner Set",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "dining-1": {
+    "name": "Coffee Cup Pair",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "dining-2": {
+    "name": "Linen Placemat",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "dining-3": {
+    "name": "Cotton Tablecloth",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "dining-4": {
+    "name": "Cork Trivet",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "dining-5": {
+    "name": "Oak Fruit Bowl",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "dining-6": {
+    "name": "Seasoning Jars",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "dining-7": {
+    "name": "Kitchen Shelf",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "bath-0": {
+    "name": "Linen Shower Curtain",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "bath-1": {
+    "name": "Bath Anti-slip Mat",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "bath-2": {
+    "name": "Towel Rail",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "bath-3": {
+    "name": "Bathroom Shelf",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  },
+  "bath-4": {
+    "name": "Vanity Organizer",
+    "market": "US",
+    "currency": "USD",
+    "status": "pending",
+    "priceCents": null,
+    "specification": null,
+    "source": null,
+    "reviewedOn": null
+  }
+}

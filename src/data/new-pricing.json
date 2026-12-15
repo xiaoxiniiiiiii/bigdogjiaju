@@ -1,0 +1,542 @@
+{
+  "new-pine-side-table": {
+    "name": "Pine Side Table",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 1999,
+    "specification": "Pine · 40 × 40 × 45 cm · 1 table",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "HÄGERNÄS pine stool / side table",
+      "url": "https://www.ikea.com/us/en/p/haegernaes-stool-antique-stain-pine-40606629/",
+      "currency": "USD",
+      "priceCents": 1999,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-folding-chair": {
+    "name": "Black Folding Chair",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 1499,
+    "specification": "Steel & plastic · 1 chair",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "GUNDE folding chair, regular non-member price",
+      "url": "https://www.ikea.com/us/en/p/gunde-folding-chair-black-00217797/",
+      "currency": "USD",
+      "priceCents": 1499,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-white-coffee-table": {
+    "name": "White Coffee Table",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 2999,
+    "specification": "Engineered wood · 90 × 55 cm · 1 table",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "LACK coffee table, 90 × 55 cm",
+      "url": "https://www.ikea.com/us/en/cat/coffee-tables-10716/",
+      "currency": "USD",
+      "priceCents": 2999,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-metal-shelf": {
+    "name": "White Metal Shelf",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 2499,
+    "specification": "Steel · 60 × 25 × 116 cm · 1 shelf unit",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "BAGGEBO metal shelf, 60 × 25 × 116 cm",
+      "url": "https://www.ikea.com/us/en/cat/shelf-units-11465/?msockid=03a8881e803065533e769e83816c64b6",
+      "currency": "USD",
+      "priceCents": 2499,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-cotton-curtains": {
+    "name": "Sand Cotton Curtains",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 4499,
+    "specification": "Cotton · 145 × 250 cm each · 2 panels",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "RITVA cotton curtain pair, 145 × 250 cm",
+      "url": "https://www.ikea.com/us/en/p/ritva-curtains-with-tie-backs-1-pair-white-with-heading-tape-40111992/",
+      "currency": "USD",
+      "priceCents": 4499,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-sheer-curtains": {
+    "name": "White Sheer Curtains",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 499,
+    "specification": "Polyester voile · 280 × 250 cm each · 2 panels",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "LILL polyester sheer curtain pair, 280 × 250 cm",
+      "url": "https://www.ikea.com/us/en/p/lill-sheer-curtains-1-pair-white-with-rod-pocket-90111980/",
+      "currency": "USD",
+      "priceCents": 499,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-flatweave-rug": {
+    "name": "Natural Flatweave Rug",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 2999,
+    "specification": "Cotton · 155 × 220 cm · 1 rug",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "TIPHEDE flatwoven cotton rug, 155 × 220 cm",
+      "url": "https://www.ikea.com/us/en/p/tiphede-rug-flatwoven-black-natural-20470047/",
+      "currency": "USD",
+      "priceCents": 2999,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-gray-pile-rug": {
+    "name": "Gray Low-Pile Rug",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 4999,
+    "specification": "Synthetic fiber · 80 × 150 cm · 1 rug",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "STOENSE synthetic low-pile rug, 80 × 150 cm",
+      "url": "https://www.ikea.com/us/en/p/stoense-rug-low-pile-medium-gray-50426835/",
+      "currency": "USD",
+      "priceCents": 4999,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-sage-cushion": {
+    "name": "Sage Throw Pillow",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 794,
+    "specification": "Polyester · 45 × 45 cm · insert included",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. Two-pack price normalized to one filled pillow.",
+    "source": {
+      "retailer": "Walmart US",
+      "product": "Mainstays 18-inch chenille filled pillows, $15.88 / 2 = $7.94 each",
+      "url": "https://www.walmart.com/browse/home/pillow-sets/mainstays/4044_133012_5991909_5697483/YnJhbmQ6TWFpbnN0YXlz",
+      "currency": "USD",
+      "priceCents": 794,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-oat-cushion": {
+    "name": "Oat Throw Pillow",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 794,
+    "specification": "Polyester · 45 × 45 cm · insert included",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. Two-pack price normalized to one filled pillow.",
+    "source": {
+      "retailer": "Walmart US",
+      "product": "Mainstays 18-inch chenille filled pillows, $15.88 / 2 = $7.94 each",
+      "url": "https://www.walmart.com/browse/home/pillow-sets/mainstays/4044_133012_5991909_5697483/YnJhbmQ6TWFpbnN0YXlz",
+      "currency": "USD",
+      "priceCents": 794,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-botanical-print": {
+    "name": "Botanical Framed Print",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 2000,
+    "specification": "Paper & MDF frame · 30 × 40 cm · 1 print",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "Target US",
+      "product": "Threshold botanical sketch framed wall art, 11 × 14 inches",
+      "url": "https://www.target.com/s/botanical%2Bprints%2Bframed?Nao=0&category=4ydi5&limit=24&moveTo=product-list-grid&sortBy=relevance",
+      "currency": "USD",
+      "priceCents": 2000,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-abstract-print": {
+    "name": "Abstract Framed Print",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 2000,
+    "specification": "Paper & MDF frame · 30 × 40 cm · 1 print",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "Target US",
+      "product": "Threshold framed paper art, comparable small framed print",
+      "url": "https://www.target.com/s/framed%2Bdecor",
+      "currency": "USD",
+      "priceCents": 2000,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-potted-succulent": {
+    "name": "Mini Faux Succulent",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 699,
+    "specification": "Artificial plant · 9 cm pot · pot included",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "FEJKA artificial grass plant, 9 cm pot; comparable small artificial plant",
+      "url": "https://www.ikea.com/us/en/cat/fejka-series-700612/",
+      "currency": "USD",
+      "priceCents": 699,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-potted-fern": {
+    "name": "Mini Faux Fern",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 1299,
+    "specification": "Artificial plant · 9 cm pot · pot included",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "FEJKA artificial fern, 9 cm pot",
+      "url": "https://www.ikea.com/us/en/p/fejka-artificial-potted-plant-indoor-outdoor-fern-40615252/",
+      "currency": "USD",
+      "priceCents": 1299,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-white-sheet-set": {
+    "name": "White Four-Piece Sheet Set",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 1597,
+    "specification": "Microfiber · queen · flat + fitted + 2 pillowcases",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "Walmart US",
+      "product": "Mainstays Basic Value microfiber queen sheet set, four pieces",
+      "url": "https://www.walmart.com/browse/home/queen-sheets/mainstays/4044_539103_5055527_7356834/YnJhbmQ6TWFpbnN0YXlz",
+      "currency": "USD",
+      "priceCents": 1597,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-sage-sheet-set": {
+    "name": "Sage Four-Piece Sheet Set",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 1597,
+    "specification": "Microfiber · queen · flat + fitted + 2 pillowcases",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "Walmart US",
+      "product": "Mainstays Basic Value microfiber queen sheet set, four pieces",
+      "url": "https://www.walmart.com/browse/home/queen-sheets/mainstays/4044_539103_5055527_7356834/YnJhbmQ6TWFpbnN0YXlz",
+      "currency": "USD",
+      "priceCents": 1597,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-sand-bath-towel": {
+    "name": "Sand Cotton Bath Towel",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 799,
+    "specification": "Cotton · 70 × 140 cm · 1 towel",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "VÅGSJÖN cotton bath towel, 70 × 140 cm",
+      "url": "https://www.ikea.com/us/en/p/vagsjoen-bath-towel-dark-gray-30353608/",
+      "currency": "USD",
+      "priceCents": 799,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-sage-bath-towel": {
+    "name": "Sage Cotton Bath Towel",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 799,
+    "specification": "Cotton · 70 × 140 cm · 1 towel",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "VÅGSJÖN cotton bath towel, 70 × 140 cm",
+      "url": "https://www.ikea.com/us/en/p/vagsjoen-bath-towel-dark-gray-30353608/",
+      "currency": "USD",
+      "priceCents": 799,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-clear-storage-box": {
+    "name": "Clear Storage Box",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 499,
+    "specification": "Polypropylene · 11 L · lid included",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "SAMLA clear storage box with lid, 11 L",
+      "url": "https://www.ikea.com/us/en/cat/samla-series-12553/",
+      "currency": "USD",
+      "priceCents": 499,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-fabric-storage-box": {
+    "name": "Oat Fabric Storage Cube",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 499,
+    "specification": "Polyester · 33 × 38 × 33 cm · 1 open cube",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "DRÖNA open fabric box, 33 × 38 × 33 cm",
+      "url": "https://www.ikea.com/us/en/p/droena-box-black-60508430/",
+      "currency": "USD",
+      "priceCents": 499,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-sage-bath-mat": {
+    "name": "Sage Microfiber Bath Mat",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 999,
+    "specification": "Microfiber · 50 × 80 cm · 1 mat",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "TOFTBO polyester bath mat, 50 × 80 cm",
+      "url": "https://www.ikea.com/us/en/p/toftbo-bath-mat-beige-60610263/",
+      "currency": "USD",
+      "priceCents": 999,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-ivory-bath-mat": {
+    "name": "Ivory Microfiber Bath Mat",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 999,
+    "specification": "Microfiber · 50 × 80 cm · 1 mat",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "TOFTBO polyester bath mat, 50 × 80 cm",
+      "url": "https://www.ikea.com/us/en/p/toftbo-bath-mat-beige-60610263/",
+      "currency": "USD",
+      "priceCents": 999,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-clear-glass-vase": {
+    "name": "Clear Glass Bud Vase",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 499,
+    "specification": "Glass · 17 cm tall · 1 vase",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "IKEA US",
+      "product": "PÅDRAG clear glass vase, 17 cm",
+      "url": "https://www.ikea.com/us/en/cat/vases-10776/",
+      "currency": "USD",
+      "priceCents": 499,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-cream-ceramic-vase": {
+    "name": "Cream Ceramic Vase",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 1000,
+    "specification": "Glazed ceramic · 20 cm tall · 1 vase",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "Target US",
+      "product": "Threshold Modern Textured ceramic bud vase, 14.3 cm; comparable small ceramic vase",
+      "url": "https://www.target.com/p/-/A-94686812",
+      "currency": "USD",
+      "priceCents": 1000,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-clay-knot": {
+    "name": "Clay Knot Ornament",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 1500,
+    "specification": "Resin · 12 cm · 1 ornament",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "Target US",
+      "product": "Threshold knot decorative object",
+      "url": "https://www.target.com/c/sculptures-figurines-decorative-objects-home-decor/decorative-objects/-/N-5xtttZal25lfmmuku",
+      "currency": "USD",
+      "priceCents": 1500,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-ivory-arch": {
+    "name": "Ivory Arch Ornament",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 999,
+    "specification": "Resin · 15 cm tall · 1 ornament",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. Resin version priced below the marble comparison.",
+    "source": {
+      "retailer": "Target US",
+      "product": "Storied Home marble arch tabletop decoration; premium-material comparison ceiling",
+      "url": "https://www.target.com/s/arch%2Bdecor",
+      "currency": "USD",
+      "priceCents": 1697,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-amber-diffuser": {
+    "name": "Amber Reed Diffuser",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 1000,
+    "specification": "Amber scent · 100 mL · bottle + 6 reeds",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "Target US",
+      "product": "Threshold 100 mL reed diffuser",
+      "url": "https://www.target.com/s/reed%20diffusers",
+      "currency": "USD",
+      "priceCents": 1000,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-linen-diffuser": {
+    "name": "Fresh Linen Reed Diffuser",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 1000,
+    "specification": "Fresh linen scent · 100 mL · bottle + 6 reeds",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "Target US",
+      "product": "Threshold 100 mL reed diffuser",
+      "url": "https://www.target.com/s/reed%20diffusers",
+      "currency": "USD",
+      "priceCents": 1000,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-white-table-lamp": {
+    "name": "White Bedside Lamp",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 1000,
+    "specification": "Fabric shade & plastic base · 29 cm · bulb excluded",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "Target US",
+      "product": "Room Essentials mini white bedside lamp, bulb excluded",
+      "url": "https://www.target.com/p/-/A-94714408",
+      "currency": "USD",
+      "priceCents": 1000,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "new-black-desk-lamp": {
+    "name": "Black Adjustable Desk Lamp",
+    "market": "US",
+    "currency": "USD",
+    "status": "market-reference",
+    "priceCents": 800,
+    "specification": "Steel · 35 cm tall · bulb excluded",
+    "pricingBasis": "US comparable retail price for the stated product size and quantity; generated illustrative image, not a branded exact-match listing. Color/design may differ. ",
+    "source": {
+      "retailer": "Target US",
+      "product": "Room Essentials black task table lamp",
+      "url": "https://www.target.com/s/desk%2Blamp%2Broom%2Bessentials",
+      "currency": "USD",
+      "priceCents": 800,
+      "match": "similar-category-only"
+    },
+    "reviewedOn": "2026-12-15"
+  }
+}
